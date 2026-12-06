@@ -1,6 +1,5 @@
 ---
-title: Welcome to Quartz
+title: Notes
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+My personal notes on various topics that interest me in mathematics, physics, computer science, and philosophy.
